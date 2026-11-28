@@ -1,0 +1,103 @@
+{
+  "$schema": "https://githubusercontent.com",
+  "name": "Timber Hearth",
+  "Base": {
+    "surfaceGravity": 22
+  },
+  "AmbientLights": [
+    {
+      "position": { "x": 0, "y": 0, "z": 0 },
+      "outerRadius": 900,
+      "innerRadius": 200,
+      "intensity": 3.5,
+      "tint": { "r": 200, "g": 255, "b": 210, "a": 255 }
+    }
+  ],
+  "Volumes": {
+    "hazardVolumes": [
+      {
+        "position": { "x": 0, "y": -243, "z": 58 },
+        "radius": 5,
+        "type": "ghostMatter",
+        "damagePerSecond": 100
+      },
+      {
+        "position": { "x": -12, "y": -241, "z": 52 },
+        "radius": 4,
+        "type": "ghostMatter",
+        "damagePerSecond": 100
+      }
+    ]
+  },
+  "Props": {
+    "geysers": [
+      { "position": { "x": 15, "y": -240, "z": 65 }, "force": 60 },
+      { "position": { "x": -15, "y": -238, "z": 70 }, "force": 60 },
+      { "position": { "x": 25, "y": -230, "z": 90 }, "force": 75 },
+      { "position": { "x": -25, "y": -230, "z": 90 }, "force": 75 },
+      { "position": { "x": 0, "y": -215, "z": 125 }, "force": 85 },
+      { "position": { "x": 60, "y": -230, "z": 60 }, "force": 80 },
+      { "position": { "x": -60, "y": -230, "z": 60 }, "force": 80 },
+      { "position": { "x": 0, "y": 250, "z": 0 }, "force": 90 },
+      { "position": { "x": 250, "y": 0, "z": 0 }, "force": 90 },
+      { "position": { "x": -250, "y": 0, "z": 0 }, "force": 90 }
+    ],
+    "tornadoes": [
+      { "position": { "x": 30, "y": -235, "z": 80 }, "height": 120, "wanderRate": 2.5, "tint": { "r": 180, "g": 255, "b": 200, "a": 255 } },
+      { "position": { "x": -35, "y": -235, "z": 75 }, "height": 120, "wanderRate": 2.5, "tint": { "r": 180, "g": 255, "b": 200, "a": 255 } },
+      { "position": { "x": 0, "y": -225, "z": 105 }, "height": 150, "wanderRate": 3.0, "tint": { "r": 180, "g": 255, "b": 200, "a": 255 } },
+      { "position": { "x": 80, "y": -220, "z": -50 }, "height": 150, "wanderRate": 3.0, "tint": { "r": 180, "g": 255, "b": 200, "a": 255 } }
+    ],
+    "details": [
+      {
+        "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body",
+        "position": { "x": 0, "y": -220, "z": 115 },
+        "scale": 0.4,
+        "alignRadial": true
+      },
+      {
+        "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body",
+        "position": { "x": 45, "y": -235, "z": 55 },
+        "scale": 0.35,
+        "alignRadial": true
+      },
+      {
+        "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body",
+        "position": { "x": -45, "y": -235, "z": 55 },
+        "scale": 0.35,
+        "alignRadial": true
+      },
+      {
+        "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body",
+        "position": { "x": 0, "y": -320, "z": 120 },
+        "scale": 1.0
+      },
+      {
+        "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body",
+        "position": { "x": 120, "y": -300, "z": 100 },
+        "scale": 1.0
+      },
+      {
+        "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body",
+        "position": { "x": -120, "y": -300, "z": 100 },
+        "scale": 1.0
+      },
+      {
+        "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body",
+        "position": { "x": 0, "y": -280, "z": 220 },
+        "scale": 1.2
+      },
+      {
+        "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body",
+        "position": { "x": 150, "y": -250, "z": -150 },
+        "scale": 1.2
+      },
+      {
+        "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body",
+        "position": { "x": -150, "y": -250, "z": -150 },
+        "scale": 1.2
+      }
+    ]
+  }
+}
+

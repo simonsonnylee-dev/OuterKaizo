@@ -1,0 +1,22 @@
+{
+  "$schema": "https://githubusercontent.com",
+  "name": "Sun",
+  "Star": {
+    "size": 2500,
+    "tint": { "r": 255, "g": 255, "b": 255, "a": 255 },
+    "endTint": { "r": 255, "g": 255, "b": 255, "a": 255 },
+    "lightTint": { "r": 255, "g": 255, "b": 255, "a": 255 },
+    "solarLuminosity": 5.0,
+    "hasStar": true
+  },
+  "AmbientLights": [
+    {
+      "position": { "x": 0, "y": 0, "z": 0 },
+      "outerRadius": 30000,
+      "innerRadius": 2500,
+      "intensity": 2.5,
+      "tint": { "r": 255, "g": 255, "b": 255, "a": 255 }
+    }
+  ]
+}
+

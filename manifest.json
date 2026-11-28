@@ -1,0 +1,11 @@
+{
+  "$schema": "https://githubusercontent.com",
+  "filename": "NewHorizonsConfig.dll",
+  "author": "crumb",
+  "name": "Outer Kaizo",
+  "uniqueName": "crumb.OuterKaizo",
+  "version": "0.1.0",
+  "owmlVersion": "2.9.8",
+  "dependencies": [ "xen.NewHorizons" ]
+}
+

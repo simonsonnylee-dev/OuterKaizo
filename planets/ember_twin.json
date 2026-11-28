@@ -1,0 +1,87 @@
+{
+  "$schema": "https://githubusercontent.com",
+  "name": "Ember Twin",
+  "Base": {
+    "surfaceGravity": 18
+  },
+  "AmbientLights": [
+    {
+      "position": { "x": 0, "y": 0, "z": 0 },
+      "outerRadius": 600,
+      "innerRadius": 140,
+      "intensity": 3.5,
+      "tint": { "r": 255, "g": 60, "b": 60, "a": 255 }
+    }
+  ],
+  "Sand": {
+    "size": 170,
+    "curve": [
+      { "time": 0, "value": 0.1 },
+      { "time": 4, "value": 1 }
+    ]
+  },
+  "Volumes": {
+    "hazardVolumes": [
+      {
+        "position": { "x": 10, "y": 152, "z": 15 },
+        "radius": 6,
+        "type": "ghostMatter",
+        "damagePerSecond": 100
+      },
+      {
+        "position": { "x": 0, "y": -155, "z": 12 },
+        "radius": 6,
+        "type": "ghostMatter",
+        "damagePerSecond": 100
+      }
+    ]
+  },
+  "Props": {
+    "geysers": [
+      { "position": { "x": 0, "y": 150, "z": 0 }, "force": 85 },
+      { "position": { "x": 145, "y": 40, "z": -20 }, "force": 85 },
+      { "position": { "x": -145, "y": -40, "z": 20 }, "force": 85 },
+      { "position": { "x": 15, "y": -145, "z": -15 }, "force": 85 },
+      { "position": { "x": -30, "y": 30, "z": 145 }, "force": 85 }
+    ],
+    "details": [
+      {
+        "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body",
+        "position": { "x": 0, "y": 145, "z": 25 },
+        "scale": 0.3,
+        "alignRadial": true
+      },
+      {
+        "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body",
+        "position": { "x": 120, "y": 65, "z": -40 },
+        "scale": 0.3,
+        "alignRadial": true
+      },
+      {
+        "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body",
+        "position": { "x": -115, "y": -70, "z": 35 },
+        "scale": 0.3,
+        "alignRadial": true
+      },
+      {
+        "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body",
+        "position": { "x": 20, "y": -140, "z": -30 },
+        "scale": 0.35,
+        "alignRadial": true
+      },
+      {
+        "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body",
+        "position": { "x": -45, "y": 40, "z": 135 },
+        "scale": 0.3,
+        "alignRadial": true
+      },
+      {
+        "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body",
+        "position": { "x": 85, "y": -90, "z": -85 },
+        "scale": 0.35,
+        "alignRadial": true
+      }
+    ]
+  }
+}
+

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://githubusercontent.com",
+  "name": "DB_PioneerDimension",
+  "Atmosphere": {
+    "fogTint": { "r": 255, "g": 255, "b": 255, "a": 255 },
+    "fogDensity": 1.0,
+    "fogSize": 1000
+  },
+  "Props": {
+    "details": [
+      { "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body", "position": { "x": 85, "y": 45, "z": 110 }, "scale": 0.55 },
+      { "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body", "position": { "x": -85, "y": -45, "z": 110 }, "scale": 0.55 },
+      { "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body", "position": { "x": 120, "y": -70, "z": 170 }, "scale": 0.65 },
+      { "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body", "position": { "x": -120, "y": 70, "z": 170 }, "scale": 0.65 },
+      { "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body", "position": { "x": 0, "y": 140, "z": 210 }, "scale": 0.7 },
+      { "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body", "position": { "x": 0, "y": -140, "z": 210 }, "scale": 0.7 },
+      { "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body", "position": { "x": 160, "y": 90, "z": -90 }, "scale": 0.75 },
+      { "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body", "position": { "x": -160, "y": -90, "z": -90 }, "scale": 0.75 },
+      { "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body", "position": { "x": 70, "y": -110, "z": 270 }, "scale": 0.5 },
+      { "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body", "position": { "x": -70, "y": 110, "z": 270 }, "scale": 0.5 },
+      { "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body", "position": { "x": 190, "y": -40, "z": 60 }, "scale": 0.8 },
+      { "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body", "position": { "x": -190, "y": 40, "z": -60 }, "scale": 0.8 }
+    ]
+  }
+}
+

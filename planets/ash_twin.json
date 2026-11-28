@@ -1,0 +1,88 @@
+{
+  "$schema": "https://githubusercontent.com",
+  "name": "Ash Twin",
+  "Base": {
+    "surfaceGravity": 18
+  },
+  "AmbientLights": [
+    {
+      "position": { "x": 0, "y": 0, "z": 0 },
+      "outerRadius": 600,
+      "innerRadius": 150,
+      "intensity": 4.0,
+      "tint": { "r": 255, "g": 240, "b": 200, "a": 255 }
+    }
+  ],
+  "Sand": {
+    "size": 170,
+    "curve": [
+      { "time": 0, "value": 1 },
+      { "time": 3, "value": 0.1 }
+    ]
+  },
+  "Volumes": {
+    "hazardVolumes": [
+      {
+        "position": { "x": 168, "y": 10, "z": 0 },
+        "radius": 7,
+        "type": "ghostMatter",
+        "damagePerSecond": 100
+      },
+      {
+        "position": { "x": 168, "y": -10, "z": 0 },
+        "radius": 7,
+        "type": "ghostMatter",
+        "damagePerSecond": 100
+      }
+    ]
+  },
+  "Props": {
+    "tornadoes": [
+      { "position": { "x": 170, "y": 20, "z": 15 }, "height": 100, "wanderRate": 3.5, "tint": { "r": 255, "g": 210, "b": 140, "a": 255 } },
+      { "position": { "x": 170, "y": -20, "z": -15 }, "height": 100, "wanderRate": 3.5, "tint": { "r": 255, "g": 210, "b": 140, "a": 255 } },
+      { "position": { "x": -170, "y": 15, "z": 20 }, "height": 100, "wanderRate": 3.5, "tint": { "r": 255, "g": 210, "b": 140, "a": 255 } },
+      { "position": { "x": -170, "y": -15, "z": -20 }, "height": 100, "wanderRate": 3.5, "tint": { "r": 255, "g": 210, "b": 140, "a": 255 } },
+      { "position": { "x": 0, "y": 172, "z": 10 }, "height": 110, "wanderRate": 3.0, "tint": { "r": 255, "g": 210, "b": 140, "a": 255 } },
+      { "position": { "x": 0, "y": -172, "z": -10 }, "height": 110, "wanderRate": 3.0, "tint": { "r": 255, "g": 210, "b": 140, "a": 255 } }
+    ],
+    "details": [
+      {
+        "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body",
+        "position": { "x": 0, "y": 175, "z": 0 },
+        "scale": 0.45,
+        "alignRadial": true
+      },
+      {
+        "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body",
+        "position": { "x": 165, "y": 25, "z": 15 },
+        "scale": 0.4,
+        "alignRadial": true
+      },
+      {
+        "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body",
+        "position": { "x": -165, "y": -25, "z": -15 },
+        "scale": 0.4,
+        "alignRadial": true
+      },
+      {
+        "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body",
+        "position": { "x": 15, "y": 20, "z": 168 },
+        "scale": 0.4,
+        "alignRadial": true
+      },
+      {
+        "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body",
+        "position": { "x": -15, "y": -20, "z": -168 },
+        "scale": 0.4,
+        "alignRadial": true
+      },
+      {
+        "path": "DB_AnglerNestDimension_Body/Sector_AnglerNestDimension/Interactables_AnglerNestDimension/Anglerfish_Body",
+        "position": { "x": 0, "y": -185, "z": 0 },
+        "scale": 0.6
+      }
+    ]
+  }
+}
+
+
